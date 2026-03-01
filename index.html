@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HPR | Tu Red Social</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <div id="app">
+        <header class="glass">
+            <div class="logo-container">
+                <h1 id="logo">Hablando Para Razonar</h1>
+                <p class="tagline">...Comentemos</p>
+            </div>
+        </header>
+
+        <main id="content">
+            <!-- Content will be injected here -->
+            <div id="loader" class="loader-container">
+                <div class="spinner"></div>
+            </div>
+        </main>
+
+        <footer class="glass-footer">
+            <button id="btn-home" class="nav-icon">🏠</button>
+            <button id="btn-new" class="nav-icon plus-btn">+</button>
+            <button id="btn-profile" class="nav-icon">👤</button>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
